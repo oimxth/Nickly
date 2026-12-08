@@ -96,11 +96,6 @@ Algumas informações, como o histórico completo de nomes e a data exata em que
 
 A disponibilidade também pode ser afetada por **cooldowns, filtros ou outras restrições da Mojang**.
 
-> [!IMPORTANT]
-> Nunca publique seu `.env` ou `DISCORD_TOKEN` no GitHub.
-
----
-
 <div align="center">
 
 Desenvolvido com **Node.js + discord.js**
